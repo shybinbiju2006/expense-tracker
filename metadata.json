@@ -1,0 +1,6 @@
+{
+  "name": "Spendly",
+  "description": "WalletPulse & Spendly personal finance tracker with beautiful dashboards, transaction addition, budget tracking, transaction history with filter/search, and profile controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
